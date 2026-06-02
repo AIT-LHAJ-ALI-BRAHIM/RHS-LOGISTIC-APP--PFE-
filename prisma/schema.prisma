@@ -60,23 +60,7 @@ model Payment {
   createdAt   DateTime @default(now())
 }
 
-model Settings {
-  id          String   @id @default(cuid())
-  companyName String
-  email       String?
-  phone       String?
-  address     String?
-  city        String?
-  country     String   @default("Maroc")
-  ice         String?
-  ifiscal     String?
-  rc          String?
-  logo        String?
-  tvaDefault  Float    @default(20)
-  currency    String   @default("MAD")
-  createdAt   DateTime @default(now())
-  updatedAt   DateTime @updatedAt
-}
+
 
 model Vehicle {
   id              String   @id @default(cuid())

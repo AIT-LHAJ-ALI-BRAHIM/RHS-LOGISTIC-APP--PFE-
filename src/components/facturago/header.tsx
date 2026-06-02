@@ -1,7 +1,6 @@
 'use client'
 
-import { Menu, Search } from 'lucide-react'
-import { Input } from '@/components/ui/input'
+import { Menu } from 'lucide-react'
 
 interface HeaderProps {
   activePage: string
@@ -40,15 +39,6 @@ export default function Header({ activePage, onMenuClick }: HeaderProps) {
         </div>
       </div>
 
-      <div className="hidden md:flex items-center flex-1 max-w-md mx-4">
-        <div className="relative w-full">
-          <Search className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-gray-400" />
-          <Input
-            placeholder="Rechercher..."
-            className="pl-9 bg-gray-50 border-gray-200"
-          />
-        </div>
-      </div>
 
     </header>
   )
